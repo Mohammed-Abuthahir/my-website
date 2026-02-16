@@ -1,0 +1,235 @@
+/* --- Global Settings --- */
+.about-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 50%, #0d2521 0%, #050505 100%);
+  padding: 120px 5% 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, sans-serif; /* Applied Gill Sans Globally */
+  font-size: 18px; /* Standard base font size */
+}
+
+.about-header {
+  text-align: center;
+  margin-bottom: 5rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.about-title {
+  font-size: 3.2rem; /* Made slightly larger for impact */
+  color: white;
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+.highlight { 
+  color: #3b82f6; 
+  text-shadow: 0 0 20px rgba(59, 130, 246, 0.4);
+}
+
+.about-subtitle {
+  color: #a1a1aa;
+  font-size: 1.2rem;
+  font-weight: 300;
+}
+
+/* --- Layout Structure --- */
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 80px; /* Increased gap for better breathing room */
+  width: 100%;
+  max-width: 1200px;
+  align-items: flex-start; /* Aligns text to top of image */
+}
+
+/* --- Image Section with Glow --- */
+.image-wrapper {
+  position: relative;
+  cursor: pointer;
+  width: 340px;
+  height: 420px;
+  border-radius: 40px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  padding: 15px;
+  animation: fadeInUp 1s ease-out;
+  box-shadow: 0 0 40px rgba(13, 37, 33, 0.5);
+}
+
+.image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 25px;
+  filter: grayscale(20%); /* Modern aesthetic */
+  transition: 0.5s ease;
+}
+
+.image-wrapper:hover img {
+  filter: grayscale(0%);
+  transform: scale(1.02);
+}
+
+.experience-badge {
+  position: absolute;
+  bottom: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  right: -15px;
+  background: #3b82f6;
+  color: white;
+  padding: 18px 30px;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 1.0rem;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+/* --- Text Side --- */
+.about-text-side {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  animation: fadeInRight 1s ease-out;
+}
+
+.bio-card {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 40px;
+  border-radius: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+}
+
+.bio-card h3 {
+  color: white;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.bio-card p {
+  color: #d1d1d6;
+  line-height: 1.8;
+  font-size: 1.17rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bio-card strong {
+  color: white;
+  font-weight: 600;
+}
+
+/* --- Stats Grid --- */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  cursor: pointer;
+}
+
+.stat-item {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: 0.3s ease;
+}
+
+.stat-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: #3b82f6;
+}
+
+.stat-icon {
+  font-size: 2.5rem;
+  color: #3b82f6;
+}
+
+.stat-item h4 {
+  color: white;
+  font-size: 1.5rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif ;
+  margin-bottom: 5px;
+}
+
+.stat-item p {
+  color: #8e8e93;
+  font-size: 1rem;
+}
+
+/* --- Fun Fact Badges --- */
+.fact-icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+}
+
+.fact-icons span {
+  background: rgba(255, 255, 255, 0.05);
+  color: white;
+  padding: 12px 24px;
+  border-radius: 100px;
+  font-size: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.fact-icons span:hover {
+  background: #3b82f6;
+  border-color: #3b82f6;
+  transform: translateY(-5px);
+}
+
+/* --- Animations --- */
+@keyframes fadeInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* --- Mobile View --- */
+@media screen and (max-width: 900px) {
+  .about-container {
+    padding-top: 100px;
+  }
+
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 50px;
+  }
+
+  .about-image-side {
+    display: flex;
+    justify-content: center;
+  }
+
+  .image-wrapper {
+    width: 300px;
+    height: 380px;
+  }
+
+  .bio-card {
+    padding: 30px 20px;
+  }
+
+  .about-stats {
+    grid-template-columns: 1fr; /* Stacked for mobile */
+  }
+
+  .about-title {
+    font-size: 2.5rem;
+  }
+}

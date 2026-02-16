@@ -1,0 +1,234 @@
+.contact-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 50%, #0d2521 0%, #050505 100%);
+  padding: 120px 5% 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-header {
+  text-align: center;
+  margin-bottom: 4rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.contact-title {
+  font-size: 2.8rem;
+  color: white;
+  font-family: 'Gill Sans', sans-serif;
+}
+
+.highlight { color: #3b82f6; }
+
+.contact-subtitle {
+  color: #a1a1aa;
+  margin-top: 10px;
+  font-size: 1.5rem;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* --- Content Layout --- */
+.contact-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 50px;
+  width: 100%;
+  cursor: pointer;
+  max-width: 1100px;
+  animation: fadeInUp 1s ease-out;
+}
+
+/* --- Info Side --- */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+ 
+  
+}
+
+.info-item {
+  background: rgba(255, 255, 255, 0.03);
+  padding: 20px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
+}
+
+.info-item:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: #3b82f6;
+  transform: translateX(10px);
+}
+
+.info-icon {
+  font-size: 1.5rem;
+  color: #3b82f6;
+}
+
+.info-text label {
+  display: block;
+  font-size: 0.8rem;
+  color: #71717a;
+  text-transform: uppercase;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 17px;
+}
+
+.info-text p {
+  color: white;
+  font-size: 1.1rem;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 19px;
+}
+
+/* --- Form Side --- */
+.contact-form {
+  background: rgba(255, 255, 255, 0.02);
+  padding: 40px;
+  border-radius: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.contact-form input, 
+.contact-form textarea {
+  width: 100%;
+  padding: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  color: white;
+  font-size: 18px;
+  outline: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form input:focus, 
+.contact-form textarea:focus {
+  border-color: #3b82f6;
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 15px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background: #2563eb;
+  transform: scale(1.02);
+}
+
+/* --- Mobile Media Query --- */
+/* --- High-End Mobile Media Query --- */
+@media screen and (max-width: 768px) {
+  .contact-container {
+    padding:80px 20px /* Reduced top padding for mobile */
+  }
+
+  .contact-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-title {
+    font-size: 2.2rem;
+    line-height: 1.2;
+  }
+
+  .contact-subtitle {
+    font-size: 1.1rem; /* Scaled down from 1.5rem for better mobile fit */
+    padding: 0 10px;
+  }
+
+  .contact-content {
+    grid-template-columns: 1fr; /* Stacks the Info and Form */
+    gap: 25px;
+    animation: fadeInUp 0.8s ease-out;
+  }
+
+  /* --- Compact Info Items for Mobile --- */
+  .contact-info {
+    gap: 12px; /* Tighter gap between cards */
+  }
+
+  .info-item {
+    padding: 15px; /* Slimmer cards */
+    gap: 15px;
+    border-radius: 12px;
+  }
+
+  .info-item:hover {
+    transform: translateX(5px); /* Reduced movement for mobile stability */
+  }
+
+  .info-icon {
+    font-size: 1.3rem;
+  }
+
+  .info-text label {
+    font-size: 14px; /* Slightly smaller labels */
+  }
+
+  .info-text p {
+    font-size: 17px; /* Clear but not overwhelming */
+  }
+
+  /* --- Streamlined Form --- */
+  .contact-form {
+    padding: 25px 20px;
+    border-radius: 20px;
+    margin-top: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  }
+
+  .contact-form input, 
+  .contact-form textarea {
+    padding:  16px; /* Slightly more compact than desktop */
+    font-size: 18px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+     width: 90%;
+  }
+
+  .submit-btn {
+    padding: 18px; /* Larger tap target for fingers */
+    font-size: 18px;
+    margin-top: 10px;
+    border-radius: 10px;
+  }
+}
+
+/* --- Specific fix for very small phones (e.g., iPhone SE) --- */
+@media screen and (max-width: 380px) {
+  .contact-title {
+    font-size: 1.8rem;
+  }
+  
+  .info-text p {
+    font-size: 15px;
+  }
+}

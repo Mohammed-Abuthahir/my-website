@@ -1,0 +1,195 @@
+.resume-container {
+  min-height: 100vh;
+  background: radial-gradient(circle at 50% 50%, #0d2521 0%, #050505 100%);
+  padding: 120px 5% 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.resume-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  animation: fadeInDown 0.8s ease-out;
+}
+
+.resume-title {
+  font-size: 2.8rem;
+  color: white;
+  font-family: 'Gill Sans', sans-serif;
+}
+
+.highlight { color: #3b82f6; }
+
+.resume-subtitle {
+  color: #a1a1aa;
+  margin-top: 10px;
+  font-size: 19px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.resume-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(15px);
+  padding: 40px;
+  border-radius: 24px;
+  width: 100%;
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 20px;
+  transition: 0.4s;
+  animation: fadeInUp 1s ease-out;
+}
+
+.resume-card:hover {
+  border-color: rgba(59, 130, 246, 0.4);
+  background: rgba(255, 255, 255, 0.05);
+}
+
+.pdf-icon {
+  font-size: 4rem;
+  color: #ef4444;
+  filter: drop-shadow(0 0 10px rgba(239, 68, 68, 0.3));
+  margin-bottom: 10px;
+}
+
+.resume-details h3 {
+  color: white;
+  font-size: 2rem;
+  margin-bottom: 8px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.resume-details p {
+  color: #71717a;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 18px;
+}
+
+.resume-actions {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.resume-btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+.resume-preview-area p{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 19px;
+    padding-top: 10px;
+}
+
+.preview {
+  background: transparent;
+  border: 1px solid #3b82f6;
+  color: #3b82f6;
+}
+
+.preview:hover {
+  background: rgba(59, 130, 246, 0.1);
+  transform: translateY(-3px);
+}
+
+.download {
+  background: #3b82f6;
+  color: white;
+  border: none;
+}
+
+.download:hover {
+  background: #2563eb;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.3);
+}
+.resume-actions a{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 18px;
+}
+
+@media screen and (max-width: 768px) {
+  .resume-container {
+    padding: 70px;
+  }
+
+  .resume-header {
+    margin-bottom: 2rem;
+  }
+
+  .resume-title {
+    font-size: 2rem; 
+    line-height: 1.5;
+  }
+
+  .resume-card {
+    padding: 30px 20px;
+    border-radius: 20px;
+    width: 100%;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+  }
+
+  .pdf-icon {
+    font-size: 3rem; 
+  }
+
+  .resume-details h3 {
+    font-size: 1.2rem;
+  }
+
+  .resume-details p {
+    font-size: 0.9rem;
+    padding: 0 10px;
+  }
+
+  .resume-actions {
+    flex-direction: column; 
+    gap: 15px;
+    width: 100%;
+  }
+
+  .resume-btn {
+    width: 90%;
+    height: 55px;
+    justify-content: center;
+    font-size: 1rem;
+    border-radius: 14px;
+  }
+
+  .download {
+    order: -1; 
+    background: linear-gradient(135deg, #3b82f6, #2563eb);
+  }
+
+  .resume-preview-area {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    opacity: 0.6;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  .resume-title {
+    font-size: 1.7rem;
+  }
+  
+  .resume-card {
+    padding: 20px 15px;
+  }
+}
